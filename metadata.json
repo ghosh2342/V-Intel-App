@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Intel",
+  "description": "An ultra-fast vehicle intelligence search system with CSV/XLSX file upload, fuzzy matching, and deep-dive details sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
